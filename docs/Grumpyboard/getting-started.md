@@ -54,8 +54,8 @@ To get started flashing your board, you'll need the following:
 - **Connect via USB-C:** Plug a USB-C cable into the GrumpyBoard and connect the other end to your computer.
 - **Put the board into boot mode:** Hold down the left button on the Grumpy Board, then press the right button once. Release the left button, and your board will now be in boot mode.
 - **Visit the flashing portal:** Navigate to [Grumpymesh.com/flasher](https://grumpymesh.com/flasher) in your web browser.
-- **Choose firmware:** Select the firmware type you prefer: **Client** or **Repeater**.
-- **Select whether you'd like Wi-Fi configuration:** If you choose Repeater, you will be asked whether you'd like to configure the board via a Wi-Fi web portal. If you choose to enable it, the board will create a Wi-Fi access point called "Grumpymesh" after it reboots for the first time. You can then use this portal to configure the board's settings via a phone or computer.
+- **Choose firmware:** Select the firmware type you prefer: **Repeater**.
+- **Select whether you'd like Wi-Fi configuration:** When you choose Repeater, you will be asked whether you'd like to configure the board via a Wi-Fi web portal. If you choose to enable it, the board will create a Wi-Fi access point called "Grumpymesh" after it reboots for the first time. You can then use this portal to configure the board's settings via a phone or computer.
 - **Flash the firmware:** Click Erase and then click the Flash button. Your browser will ask you to select the device at the top left.
 - **Wait 1–2 minutes:** After the flashing process is complete, you will have a flashed GrumpyBoard ready to use.
 

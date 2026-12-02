@@ -35,6 +35,7 @@ nav:
       - Grumpy Mesh Board:
           - Specs: Grumpyboard/board-specs.md
           - Getting Started: Grumpyboard/getting-started.md
+          - Getting Started (Companion): Grumpyboard/getting-started-companion.md
           - Expansion Port: Grumpyboard/expansion-port.md
       - Grumpy Jr:
           - Setup: Grumpy-Jr/setup.md
